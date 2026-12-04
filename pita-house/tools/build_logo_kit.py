@@ -50,16 +50,18 @@ def labelize(a, pal=PAL, thin=4):
     return lab[idx[0], idx[1]]
 
 
-def trace(lab, pal, path, transparent=None):
-    """Trace a label map to SVG in exact palette colours. transparent = colour to drop."""
+def trace(lab, pal, path, transparent=None, **options):
+    """Trace a label map to SVG in exact palette colours. transparent = colour to drop.
+    options override the tracer settings (corner_threshold, length_threshold, ...)."""
     P = np.array([rgb(h) for h in pal], np.uint8)
     tmp = path + ".flat.png"
     Image.fromarray(P[lab]).save(tmp)
-    cfg = vtracer.Config(clustering="color-cluster", mode="spline", filter_speckle=10, color_precision=8,
-                         hierarchical="cutout" if transparent else "stacked", layer_difference=0,
-                         corner_threshold=60, length_threshold=4.0, max_iterations=10,
-                         splice_threshold=45, path_precision=1)
-    cfg.convert_file(tmp, path)
+    settings = dict(clustering="color-cluster", mode="spline", filter_speckle=10, color_precision=8,
+                    hierarchical="cutout" if transparent else "stacked", layer_difference=0,
+                    corner_threshold=60, length_threshold=4.0, max_iterations=10,
+                    splice_threshold=45, path_precision=1)
+    settings.update(options)
+    vtracer.Config(**settings).convert_file(tmp, path)
     os.remove(tmp)
     s = open(path).read()
     Pf = P.astype(np.float32)
