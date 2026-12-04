@@ -21,6 +21,8 @@ FONTS = {
     "fraunces": "Fraunces[SOFT,WONK,opsz,wght].ttf",
     "bricolage": "BricolageGrotesque[opsz,wdth,wght].ttf",
     "instrument": "InstrumentSans[wdth,wght].ttf",
+    "gabarito": "Gabarito[wght].ttf",
+    "youngserif": "YoungSerif-Regular.ttf",
 }
 
 
@@ -28,7 +30,7 @@ FONTS = {
 def instance(name, axes_items):
     axes = dict(axes_items)
     f = TTFont(os.path.join(FONT_DIR, FONTS[name]))
-    inst = instantiateVariableFont(f, axes, overlap=OverlapMode.REMOVE)
+    inst = instantiateVariableFont(f, axes, overlap=OverlapMode.REMOVE) if "fvar" in f else f
     buf = io.BytesIO()
     inst.save(buf)
     data = buf.getvalue()
