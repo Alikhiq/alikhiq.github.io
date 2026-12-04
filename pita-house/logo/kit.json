@@ -1,0 +1,47 @@
+{
+ "palette": {
+  "name": "Sanzo Wada, A Dictionary of Colour Combinations, no. 298",
+  "Black": "#111314",
+  "Peach Red": "#F15A30",
+  "Lemon Yellow": "#F8ED43",
+  "Raw Sienna": "#BB7125"
+ },
+ "geometry_px": {
+  "canvas": 4096,
+  "symbol": [
+   775,
+   326,
+   3325,
+   3019
+  ],
+  "wordmark": [
+   809,
+   3110,
+   3321,
+   3769
+  ],
+  "gap_between": 91,
+  "centre_offset_px": 15.0,
+  "symbol_width": 2550,
+  "wordmark_width": 2512,
+  "after_finishing": {
+   "wordmark": [
+    775,
+    3110,
+    3325,
+    3779
+   ],
+   "centre_offset_px": 0,
+   "wordmark_width": 2550
+  }
+ },
+ "paths": {
+  "pita-house-logo": 30,
+  "pita-house-logo-transparent": 25,
+  "pita-house-icon": 18,
+  "pita-house-logo-one-colour-yellow": 23,
+  "pita-house-logo-one-colour-black": 23,
+  "pita-house-logo-one-colour-black-transparent": 18,
+  "pita-house-logo-horizontal": 31
+ }
+}
