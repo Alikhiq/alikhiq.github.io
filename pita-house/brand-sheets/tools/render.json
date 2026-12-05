@@ -1,0 +1,18 @@
+[
+ {
+  "in": "<scratch>/bs/sheet-a.html",
+  "out": "<scratch>/bs/pita-house-brand-sheet-A-olive-print.png",
+  "width": 2400,
+  "height": 1684,
+  "scale": 1.5,
+  "bg": "#F7F0E2"
+ },
+ {
+  "in": "<scratch>/bs/sheet-b.html",
+  "out": "<scratch>/bs/pita-house-brand-sheet-B-painted-village.png",
+  "width": 2400,
+  "height": 1684,
+  "scale": 1.5,
+  "bg": "#F7F0E2"
+ }
+]

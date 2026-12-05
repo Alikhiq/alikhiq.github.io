@@ -1,0 +1,70 @@
+{
+ "w1": {
+  "aspect": "21:9",
+  "inputs": [
+   "https://tempfile.aiquickdraw.com/workers/images/image_8e08f416d49582ae531c6783a8de11bf.png"
+  ],
+  "prompt": "Repaint this mural artwork as a much wider wall mural for a restaurant wall about 23 feet wide and 12 feet high. Keep the same scene and everything that makes it charming: the big old twisted olive tree on the left with its branches reaching across the top left, the eastern Mediterranean hill village of flat-roofed limestone houses with arched doorways and arched windows, stone steps and terraces, and the small details of village life: clay water jars, woven baskets of lemons and olives, potted basil and geraniums, a small domed clay bread oven with round flatbreads, a lemon tree, a pomegranate tree, a grapevine over a pergola, brass lanterns, wooden shutters, a sleeping cat on a step, a low stone bench with cushions, a few swallows near the olive tree. Use the extra width to continue the village further to the right along the hillside, with more terraces, houses, cypress trees and small olive trees. Same soft hand-painted gouache and fresco brushwork with gentle tonal shading and a matte chalky finish, the same drawing style and level of detail as the reference mural. Important layout for the real wall: the bottom third of the picture will be hidden behind restaurant booth seating. Keep the bottom third calm and simple: a low dry-stone terrace wall running the full width with wild herbs, grasses and a few small wildflowers, nothing important. Lift the houses, doors, oven, bench and all the small details up so they sit in the middle band of the picture, above that bottom third. Keep a large area of plain open sky in the upper right, about a quarter of the whole picture, completely empty, because the restaurant's logo goes there: plain warm beige with no clouds, no birds, no branches and no texture in that area. Colours only: warm beige ground #EBD9BA, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, pale limestone cream, and only small touches of deep wine red #751C26. No blue, no orange, no bright red, no grey, no terracotta. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, no towers, no domed buildings, no crosses, no crescents, no religious symbols, no flags."
+ },
+ "w2arch": {
+  "aspect": "4:3",
+  "inputs": [
+   "https://tempfile.aiquickdraw.com/workers/images/image_8e08f416d49582ae531c6783a8de11bf.png"
+  ],
+  "prompt": "Using the painting style, colours and the village of this mural, paint a new companion mural for a second restaurant wall, 15 feet wide and 11 feet 7 inches high. Same soft hand-painted gouache and fresco brushwork with gentle tonal shading and a matte chalky finish, the same drawing style and level of detail as the reference mural. Scene: a view through a large old limestone archway, as if the wall opened onto the village. The arch is built of big pale limestone blocks and frames most of the wall; a grapevine and a little deep wine-red bougainvillea climb over it. Through the arch: terraces of olive trees stepping down a gentle valley, low dry-stone walls, a few slender cypress trees, and on a far hill a small cluster of flat-roofed limestone houses. At the foot of the arch on both sides: tall clay water jars, a woven basket of lemons, a basket of olives, potted basil. Keep the upper centre of the view inside the arch as calm open sky, completely empty, about a fifth of the picture, because the restaurant's logo goes there: plain warm beige with no clouds, no birds and no texture there. Keep the bottom quarter calm and simple, only the stone floor and the base of the arch, nothing important there. Colours only: warm beige ground #EBD9BA, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, pale limestone cream, and only small touches of deep wine red #751C26. No blue, no orange, no bright red, no grey, no terracotta. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, no towers, no domed buildings, no crosses, no crescents, no religious symbols, no flags."
+ },
+ "w2grove": {
+  "aspect": "4:3",
+  "inputs": [
+   "https://tempfile.aiquickdraw.com/workers/images/image_8e08f416d49582ae531c6783a8de11bf.png"
+  ],
+  "prompt": "Using the painting style, colours and the village of this mural, paint a new companion mural for a second restaurant wall, 15 feet wide and 11 feet 7 inches high. Same soft hand-painted gouache and fresco brushwork with gentle tonal shading and a matte chalky finish, the same drawing style and level of detail as the reference mural. Scene: an olive grove on old stone terraces in warm late afternoon light. Three or four old olive trees with thick twisted trunks; the nearest one is large on the right, its branches reaching across the top right. Low dry-stone terrace walls, a wooden ladder leaning against a tree, woven baskets full of green and black olives, a clay jar of olive oil, wild herbs and a few small wildflowers. Far away on a gentle hill, in the centre, a small cluster of flat-roofed limestone houses and two cypress trees. Keep a large calm area of plain open sky across the upper left and upper centre, about a quarter of the picture, completely empty, because the restaurant's logo goes there: plain warm beige with no clouds, no birds, no branches and no texture there. Keep the bottom quarter calm and simple, a terrace wall and grasses, nothing important there. Colours only: warm beige ground #EBD9BA, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, pale limestone cream, and only small touches of deep wine red #751C26. No blue, no orange, no bright red, no grey, no terracotta. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, no towers, no domed buildings, no crosses, no crescents, no religious symbols, no flags."
+ },
+ "fix-ext": {
+  "aspect": "16:9",
+  "inputs": [
+   "{private-temp-upload}"
+  ],
+  "prompt": "This is a wide hand-painted gouache mural. The flat, plain, empty band across the bottom of the picture is unfinished. Paint it to continue the foreground downward: below the existing herbs, more wild herbs, grasses, low sage-green bushes and a few small wildflowers in cream, mustard and deep wine red, on dry golden ground, so the painting has a deeper, calm foreground and looks complete. Keep everything above that band exactly as it is, unchanged: the same picture, the same positions, the same colours and style. The new part must match the brushwork, matte chalky finish and colours exactly and blend in seamlessly with no visible line. Nothing important in the new part: no objects, no stones with marks, no people, no animals, no lettering."
+ },
+ "fix-A": {
+  "aspect": "1:1",
+  "resolution": "2K",
+  "inputs": [
+   "{private-temp-upload}"
+  ],
+  "prompt": "Close-up of a hand-painted gouache mural of a stone hill village. Edit only these small things: the two arched doorways on the house in the middle of the picture contain odd dark smudges and a figure-like shape; repaint both as plain, simple dark arched door openings with nothing inside them. Also remove the small dark vertical posts and the small whitish smudge on the green hillside at the left, painting plain hillside and soft bushes there. Keep everything else exactly the same: same composition, same positions, same colours, same soft hand-painted gouache brushwork and matte finish. No people, no lettering, no letters or marks."
+ },
+ "fix-B": {
+  "aspect": "1:1",
+  "resolution": "2K",
+  "inputs": [
+   "{private-temp-upload}"
+  ],
+  "prompt": "Close-up of a hand-painted gouache mural. Edit only one thing: the broken, half clay pot shape on the step to the right of the round clay pot, beside the trunk of the pomegranate tree. Replace it with a small whole round clay pot holding a little basil plant, in the same style as the pot next to it. Keep everything else exactly the same: same composition, same positions, same colours, same soft hand-painted gouache brushwork and matte finish. No people, no lettering, no letters or marks."
+ },
+ "fix-C": {
+  "aspect": "1:1",
+  "resolution": "2K",
+  "inputs": [
+   "{private-temp-upload}"
+  ],
+  "prompt": "Close-up of a hand-painted gouache mural. Edit only one thing: remove the small dark bird-like, Y-shaped smudge on the green hillside in the middle of the picture, just right of the tall dark cypress tree, and paint plain soft green bushes and hillside there. Keep everything else exactly the same: same composition, same positions, same colours, same soft hand-painted gouache brushwork and matte finish. No people, no lettering, no letters or marks."
+ },
+ "fix-E": {
+  "aspect": "1:1",
+  "resolution": "2K",
+  "inputs": [
+   "{private-temp-upload}"
+  ],
+  "prompt": "Close-up of a hand-painted gouache mural. Edit only the door hardware: on the wine-red wooden arched door, replace the small black squiggly marks and fittings with two simple round black iron ring handles and a few plain round iron studs. Keep the door, its planks, the stone arch, the lantern and the plants. Keep everything else exactly the same: same composition, same positions, same colours, same soft hand-painted gouache brushwork and matte finish. No people, no lettering, no letters or marks."
+ },
+ "fix-V": {
+  "aspect": "1:1",
+  "resolution": "2K",
+  "inputs": [
+   "{private-temp-upload}"
+  ],
+  "prompt": "Close-up of a hand-painted gouache mural showing the large pale limestone blocks of an arch. Edit only one thing: remove the faint scratched scribble marks that look like handwriting on the stone blocks, leaving clean, plain limestone with the same soft painted texture. Keep the blocks, their edges and shading, the vine tendril at the top and everything else. Keep everything else exactly the same: same composition, same positions, same colours, same soft hand-painted gouache brushwork and matte finish. No people, no lettering, no letters or marks."
+ }
+}

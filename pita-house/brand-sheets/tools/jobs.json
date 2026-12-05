@@ -1,0 +1,185 @@
+{
+ "a-scene": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "{private-photo-upload}",
+   "https://raw.githubusercontent.com/Alikhiq/alikhiq.github.io/claude/magical-archimedes-70v9sb/pita-house/moodboard/ref/int-mural.png"
+  ],
+  "prompt": "Create a wide mural design as flat artwork. Subject, taken from the mural painted on the left wall in the first image: a large old olive tree with a thick twisted trunk in the left foreground, its branches reaching across the top left; behind it an old eastern Mediterranean hill village of flat-roofed limestone houses with arched doorways and arched windows, stone steps, low stone terrace walls, clay pots and flowering vines, climbing a gentle hill, with a few slender cypress trees and small olive trees between the houses. Behind the village on the right, a large rising sun made of concentric arcs. Draw it in the flat linocut and screen-print style of the mural in the second image: bold simplified flat shapes with clean hard edges, carved hatch lines for shading, flat even colour, no gradients, no brush texture, no soft shadows, no black outlines. The upper right third of the picture is open plain beige sky, kept empty so a logo can be placed there later. Calm and uncluttered, easy to read from across a room. Use only these colours: warm beige #EBD9BA as the ground, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, and a small amount of deep wine red #751C26. No blue, no orange, no terracotta, no bright red, no pure black, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings or religious symbols, no flags. Flat artwork only that fills the whole frame edge to edge: not a photograph, not shown on a wall, no frame, no border, no mock-up."
+ },
+ "a-pat-olive": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "1:1",
+  "input_urls": [
+   "https://raw.githubusercontent.com/Alikhiq/alikhiq.github.io/claude/magical-archimedes-70v9sb/pita-house/moodboard/ref/int-mural.png"
+  ],
+  "prompt": "Create a repeating surface pattern as flat artwork, in the flat linocut and screen-print style of the olive tree leaves in the first image: olive branches with slender leaves and round olives, scattered evenly in a tossed all-over layout on a plain beige #EBD9BA ground, at a medium scale with about twelve branches visible, motifs running off all four edges. Leaves in dark olive green and sage olive green; most olives dark olive, a few deep wine red, a few mustard gold. Bold simplified flat shapes with clean hard edges, carved hatch lines for shading, flat even colour, no gradients, no brush texture, no soft shadows, no black outlines. Even density with calm beige space between the branches. Use only these colours: warm beige #EBD9BA as the ground, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, and a small amount of deep wine red #751C26. No blue, no orange, no terracotta, no bright red, no pure black, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings or religious symbols, no flags. Flat artwork only that fills the whole frame edge to edge: not a photograph, not shown on a wall, no frame, no border, no mock-up."
+ },
+ "a-pat-arch": {
+  "model": "gpt-image-2-text-to-image",
+  "aspect_ratio": "1:1",
+  "prompt": "Create a repeating geometric surface pattern as flat screen-print artwork: a regular grid of rounded arch shapes like small doorways, in staggered rows like tiles, each arch holding a rising sun made of three concentric arcs. Plain beige #EBD9BA ground. The arch shapes alternate between dark olive green #2B3820 and sage olive green #7D8450; the sun arcs inside are beige and mustard gold #D3993A, with a small deep wine red #751C26 half-circle at the centre of each sun. Precise, symmetrical and evenly spaced, about five arches across, the pattern running off all four edges. Flat even colour, clean hard edges, no gradients, no texture, no shadows. Use only these colours: warm beige #EBD9BA as the ground, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, and a small amount of deep wine red #751C26. No blue, no orange, no terracotta, no bright red, no pure black, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings or religious symbols, no flags. Flat artwork only that fills the whole frame edge to edge: not a photograph, not shown on a wall, no frame, no border, no mock-up."
+ },
+ "a-spots": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "https://raw.githubusercontent.com/Alikhiq/alikhiq.github.io/claude/magical-archimedes-70v9sb/pita-house/moodboard/ref/int-mural.png"
+  ],
+  "prompt": "Create a sheet of six separate small spot illustrations as flat artwork, arranged in a tidy grid of three columns and two rows on a plain beige #EBD9BA ground with generous empty space between them, drawn in the flat linocut and screen-print style of the first image: bold simplified flat shapes with clean hard edges, carved hatch lines for shading, flat even colour, no gradients, no brush texture, no soft shadows, no black outlines. The six drawings, each centred in its own cell and all at a similar size: an olive branch with leaves and olives; a stack of round pita breads; a halved lemon with a leaf; a split pomegranate showing its seeds; a bunch of flat-leaf parsley; a small bowl of hummus with a swirl on top. No dividing lines between the cells. Use only these colours: warm beige #EBD9BA as the ground, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, and a small amount of deep wine red #751C26. No blue, no orange, no terracotta, no bright red, no pure black, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings or religious symbols, no flags. Flat artwork only that fills the whole frame edge to edge: not a photograph, not shown on a wall, no frame, no border, no mock-up."
+ },
+ "b-scene": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create a wide mural design as flat artwork. Repaint the mural from the left wall of the first image as if seen straight on, without the room: a large old olive tree with a thick twisted trunk in the left foreground, its branches reaching across the top left; behind it an old eastern Mediterranean hill village of flat-roofed limestone houses with arched doorways and arched windows, stone steps, low stone terrace walls, clay pots and flowering vines, climbing a gentle hill, with a few slender cypress trees and small olive trees between the houses. Keep its warm hand-painted look, soft hand-painted gouache and fresco brushwork with gentle tonal shading and a matte chalky finish, but simplify it: fewer and larger shapes, much less small detail, calm and uncluttered so it reads from across a room. The sky is plain warm beige #EBD9BA, and the upper right third of the picture is open sky kept empty so a logo can be placed there later. Stone in limestone beige and cream, foliage in sage olive and dark olive green, small touches of deep wine red #751C26 on doors, shutters and flowering vines, small touches of mustard gold. Do not include the PITA HOUSE lettering. Use only these colours: warm beige #EBD9BA as the ground, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, and a small amount of deep wine red #751C26. No blue, no orange, no terracotta, no bright red, no pure black, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings or religious symbols, no flags. Flat artwork only that fills the whole frame edge to edge: not a photograph, not shown on a wall, no frame, no border, no mock-up."
+ },
+ "b-pat-olive": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "1:1",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create a repeating surface pattern as flat artwork, hand-painted in the same warm gouache style as the olive tree leaves in the mural on the left wall of the first image: olive branches with slender leaves and round olives, scattered evenly in a tossed all-over layout on a plain beige #EBD9BA ground, at a medium scale with about twelve branches visible, motifs running off all four edges. Soft hand-painted gouache and fresco brushwork with gentle tonal shading and a matte chalky finish. Leaves in sage olive and dark olive green; most olives dark olive, a few deep wine red, a few mustard gold. Even density with calm beige space between the branches. Use only these colours: warm beige #EBD9BA as the ground, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, and a small amount of deep wine red #751C26. No blue, no orange, no terracotta, no bright red, no pure black, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings or religious symbols, no flags. Flat artwork only that fills the whole frame edge to edge: not a photograph, not shown on a wall, no frame, no border, no mock-up."
+ },
+ "b-pat-tile": {
+  "model": "gpt-image-2-text-to-image",
+  "aspect_ratio": "1:1",
+  "prompt": "Create a repeating pattern of hand-painted Mediterranean wall tiles as flat artwork, seen straight on: a regular grid of square tiles, five across and five down, every tile the same simple design, a rounded eight-petal rosette in the centre with quarter-circle arcs in the four corners that join into rings where tiles meet. Soft hand-painted gouache and fresco brushwork with gentle tonal shading and a matte chalky finish, with slightly uneven hand-painted edges and thin beige grout lines. Tile ground beige #EBD9BA; rosettes sage olive green #7D8450 with dark olive green #2B3820 centres; corner arcs dark olive green with a thin mustard gold #D3993A line; one small deep wine red #751C26 dot at the centre of each rosette. Use only these colours: warm beige #EBD9BA as the ground, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, and a small amount of deep wine red #751C26. No blue, no orange, no terracotta, no bright red, no pure black, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings or religious symbols, no flags. Flat artwork only that fills the whole frame edge to edge: not a photograph, not shown on a wall, no frame, no border, no mock-up."
+ },
+ "b-spots": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create a sheet of six separate small spot illustrations as flat artwork, arranged in a tidy grid of three columns and two rows on a plain beige #EBD9BA ground with generous empty space between them, hand-painted in the same warm gouache style as the mural on the left wall of the first image: soft hand-painted gouache and fresco brushwork with gentle tonal shading and a matte chalky finish. The six paintings, each centred in its own cell and all at a similar size: an olive branch with leaves and olives; a stack of round pita breads; a halved lemon with a leaf; a split pomegranate showing its seeds; a bunch of flat-leaf parsley; a small bowl of hummus with a swirl on top. No dividing lines between the cells, no cast shadows on the ground. Use only these colours: warm beige #EBD9BA as the ground, dark olive green #2B3820, sage olive green #7D8450, mustard gold #D3993A, and a small amount of deep wine red #751C26. No blue, no orange, no terracotta, no bright red, no pure black, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings or religious symbols, no flags. Flat artwork only that fills the whole frame edge to edge: not a photograph, not shown on a wall, no frame, no border, no mock-up."
+ },
+ "a-room": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "{private-photo-upload}",
+   "{scene}",
+   "https://raw.githubusercontent.com/Alikhiq/alikhiq.github.io/claude/magical-archimedes-70v9sb/pita-house/moodboard/ref/client-logo-black-on-white.png"
+  ],
+  "prompt": "Edit the first image, a photograph of a restaurant interior. Keep the photograph exactly as it is: the bright red walls, the black ceiling with its ducts and strip lights, the counter and its black top, the staff, the doorway and service windows, the fridge, the tiled floor, the black bin, the table and chair, the camera angle and the lighting. Change only these four things. One: the big wall on the left. Replace its mural with the artwork in the second image, printed flat on that wall in correct perspective and filling the wall the way the old mural did. Keep the flat linocut print look of the second image exactly, with its flat colours and hard edges; do not repaint it in a painted style. Two: remove the serif PITA HOUSE lettering from that wall. In its place, in the open beige sky area of the mural, put the Pita House logo from the third image, reproduced faithfully: a delicate hand-drawn olive branch with long slender leaves and three round olives, with the words pita house written beneath it in a thin lowercase handwritten signature script, spelled p-i-t-a h-o-u-s-e, in dark olive green #2B3820, large and easy to read. Three: the front of the counter. Replace the picture on it with a flat screen-printed repeating pattern of rounded arches holding concentric sun arcs, in dark olive green, sage green and mustard on a beige ground, with a plain dark olive green band along the bottom. Four: the two menu boards on the right wall. Make them plain beige boards, each showing only a small copy of the same logo in dark olive green in the middle, and nothing else. Apart from that logo there is no lettering anywhere in the image: no menu words, no prices, no address, no phone number, no slogans, no initials, no monogram. The walls stay bright red. Photorealistic photograph, same camera angle and framing as the first image."
+ },
+ "b-room": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "{private-photo-upload}",
+   "{scene}",
+   "https://raw.githubusercontent.com/Alikhiq/alikhiq.github.io/claude/magical-archimedes-70v9sb/pita-house/moodboard/ref/client-logo-black-on-white.png"
+  ],
+  "prompt": "Edit the first image, a photograph of a restaurant interior. Keep the photograph exactly as it is: the bright red walls, the black ceiling with its ducts and strip lights, the counter and its black top, the staff, the doorway and service windows, the fridge, the tiled floor, the black bin, the table and chair, the camera angle and the lighting. Change only these four things. One: the big wall on the left. Replace its mural with the artwork in the second image, applied flat on that wall in correct perspective and filling the wall the way the old mural did. Keep the soft hand-painted look of the second image exactly. Two: remove the serif PITA HOUSE lettering from that wall. In its place, in the open beige sky area of the mural, put the Pita House logo from the third image, reproduced faithfully: a delicate hand-drawn olive branch with long slender leaves and three round olives, with the words pita house written beneath it in a thin lowercase handwritten signature script, spelled p-i-t-a h-o-u-s-e, in dark olive green #2B3820, large and easy to read. Three: the front of the counter. Replace the picture on it with hand-painted olive branches with sage green leaves and dark olives scattered on a plain beige ground, with a narrow row of hand-painted green and beige rosette tiles along the top edge. Four: the two menu boards on the right wall. Make them plain beige boards, each showing only a small copy of the same logo in dark olive green in the middle, and nothing else. Apart from that logo there is no lettering anywhere in the image: no menu words, no prices, no address, no phone number, no slogans, no initials, no monogram. The walls stay bright red. Photorealistic photograph, same camera angle and framing as the first image."
+ },
+ "a-mural2": {
+  "model": "nano-banana-pro",
+  "aspect_ratio": "3:2",
+  "resolution": "2K",
+  "input_urls": [
+   "https://tempfile.aiquickdraw.com/images/chatgpt/file_00000000531481fd9b0d229f1f8bfb98.png"
+  ],
+  "prompt": "Edit this mural artwork. Keep everything already in it exactly where it is: the big olive tree, the houses, the arches and steps, the composition, the colours and the drawing style. Add many more small charming details of everyday eastern Mediterranean village life, scattered through the village, steps and terraces, each one small: clay water jars beside doorways, woven baskets of lemons and olives on the steps, potted basil and geraniums on windowsills and rooftops, a small domed clay bread oven with round flatbreads cooling beside it, a lemon tree and a pomegranate tree in courtyards, a grapevine over a pergola, hanging brass lanterns by doorways, a sleeping cat on a step, wooden shutters, a low stone bench with cushions, little arched niches with pots, a few swallows near the olive tree. Draw every new detail in exactly the same flat linocut and screen-print style as the rest of the picture: flat colour, hard clean edges, carved hatch lines, no gradients, no soft shading. Keep the upper right area of open sky completely empty, with nothing added there, because a logo goes there. Add no new large objects; only small details. Keep to the same colours: warm beige ground, dark olive green, sage olive green, mustard gold, and only small touches of deep wine red. No blue, no orange, no bright red, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, towers or religious symbols, no flags."
+ },
+ "b-mural2": {
+  "model": "nano-banana-pro",
+  "aspect_ratio": "3:2",
+  "resolution": "2K",
+  "input_urls": [
+   "https://tempfile.aiquickdraw.com/images/chatgpt/file_000000007e6481f5a3671a434ce4d09f.png"
+  ],
+  "prompt": "Edit this mural artwork. Keep everything already in it exactly where it is: the big olive tree, the houses, the arches and steps, the composition, the colours and the drawing style. Add many more small charming details of everyday eastern Mediterranean village life, scattered through the village, steps and terraces, each one small: clay water jars beside doorways, woven baskets of lemons and olives on the steps, potted basil and geraniums on windowsills and rooftops, a small domed clay bread oven with round flatbreads cooling beside it, a lemon tree and a pomegranate tree in courtyards, a grapevine over a pergola, hanging brass lanterns by doorways, a sleeping cat on a step, wooden shutters, a low stone bench with cushions, little arched niches with pots, a few swallows near the olive tree. Paint every new detail in exactly the same soft hand-painted gouache style as the rest of the picture, with the same brushwork and matte finish. Remove any tower on the far hilltop and replace it with an ordinary flat-roofed house. Keep the upper right area of open sky completely empty, with nothing added there, because a logo goes there. Add no new large objects; only small details. Keep to the same colours: warm beige ground, dark olive green, sage olive green, mustard gold, and only small touches of deep wine red. No blue, no orange, no bright red, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, towers or religious symbols, no flags."
+ },
+ "a-spots-s2": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "https://tempfile.aiquickdraw.com/images/chatgpt/file_000000000be081f5b3f7a091ac1bb7a7.png"
+  ],
+  "prompt": "Create a second sheet of six separate small spot illustrations that belong to the same set as the first image: exactly the same drawing style, line weight, colours, level of detail and plain beige ground. Arrange them in a tidy grid of three columns and two rows with generous empty space between them, each drawing centred in its own cell, all at a similar size, none touching the edges. No dividing lines between cells. The six drawings: three falafel balls with one broken open to show the green inside; a gyro wrap in a paper wrapper with lettuce and tomato showing; a small bowl of green and black olives; a clay jug of olive oil with an olive branch; a square piece of baklava topped with crushed pistachios; a small glass of mint tea with a sprig of mint. Keep to the same colours: warm beige ground, dark olive green, sage olive green, mustard gold, and only small touches of deep wine red. No blue, no orange, no bright red, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, towers or religious symbols, no flags."
+ },
+ "a-spots-s3": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "https://tempfile.aiquickdraw.com/images/chatgpt/file_000000000be081f5b3f7a091ac1bb7a7.png"
+  ],
+  "prompt": "Create a second sheet of six separate small spot illustrations that belong to the same set as the first image: exactly the same drawing style, line weight, colours, level of detail and plain beige ground. Arrange them in a tidy grid of three columns and two rows with generous empty space between them, each drawing centred in its own cell, all at a similar size, none touching the edges. No dividing lines between cells. The six drawings: a ripe tomato and a cucumber with a slice cut off; a whole garlic bulb with one clove beside it; a sprig of fresh mint; a small bowl heaped with chickpeas; a small domed clay bread oven with a flatbread in front; a brass Arabic coffee pot with a small cup. Keep to the same colours: warm beige ground, dark olive green, sage olive green, mustard gold, and only small touches of deep wine red. No blue, no orange, no bright red, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, towers or religious symbols, no flags."
+ },
+ "b-spots-s2": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "https://tempfile.aiquickdraw.com/images/chatgpt/file_00000000eaa081f5a8e7e6b65e7f3492.png"
+  ],
+  "prompt": "Create a second sheet of six separate small spot illustrations that belong to the same set as the first image: exactly the same drawing style, line weight, colours, level of detail and plain beige ground. Arrange them in a tidy grid of three columns and two rows with generous empty space between them, each drawing centred in its own cell, all at a similar size, none touching the edges. No dividing lines between cells. The six drawings: three falafel balls with one broken open to show the green inside; a gyro wrap in a paper wrapper with lettuce and tomato showing; a small bowl of green and black olives; a clay jug of olive oil with an olive branch; a square piece of baklava topped with crushed pistachios; a small glass of mint tea with a sprig of mint. Keep to the same colours: warm beige ground, dark olive green, sage olive green, mustard gold, and only small touches of deep wine red. No blue, no orange, no bright red, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, towers or religious symbols, no flags."
+ },
+ "b-spots-s3": {
+  "model": "gpt-image-2-image-to-image",
+  "aspect_ratio": "3:2",
+  "input_urls": [
+   "https://tempfile.aiquickdraw.com/images/chatgpt/file_00000000eaa081f5a8e7e6b65e7f3492.png"
+  ],
+  "prompt": "Create a second sheet of six separate small spot illustrations that belong to the same set as the first image: exactly the same drawing style, line weight, colours, level of detail and plain beige ground. Arrange them in a tidy grid of three columns and two rows with generous empty space between them, each drawing centred in its own cell, all at a similar size, none touching the edges. No dividing lines between cells. The six drawings: a ripe tomato and a cucumber with a slice cut off; a whole garlic bulb with one clove beside it; a sprig of fresh mint; a small bowl heaped with chickpeas; a small domed clay bread oven with a flatbread in front; a brass Arabic coffee pot with a small cup. Keep to the same colours: warm beige ground, dark olive green, sage olive green, mustard gold, and only small touches of deep wine red. No blue, no orange, no bright red, no grey. No lettering, letters, numbers, signatures, watermarks or logos anywhere. No people. No religious buildings, towers or religious symbols, no flags."
+ },
+ "food-032": {
+  "model": "nano-banana-pro",
+  "aspect_ratio": "4:5",
+  "resolution": "2K",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create an eye-catching food advertising image from this real photograph of the foil-wrapped gyro and the basket of seasoned fries. Keep the food itself exactly as photographed: every ingredient, its colours, shapes and arrangement, and the bowl or plate. Do not add, remove, redraw or improve any of the food. Remove the table, the burlap cloth and the herb props. Place the dish on a flat warm beige #EBD9BA background. Behind it stands a tall dark olive green #2B3820 arch shape like a doorway, with a thin mustard gold #D3993A line inside its edge. The dish is bigger than the arch and bursts out of it at the bottom and sides, overlapping the frame so it pops forward, with a soft natural shadow under it. Around the dish, a few shreds of lettuce, two tomato slices, red onion rings and three golden fries float in the air as if just tossed, sharp and in focus. Bright, fresh, appetising studio light, crisp detail. No text, no logos, no hands, no people, no utensils."
+ },
+ "food-012": {
+  "model": "nano-banana-pro",
+  "aspect_ratio": "4:5",
+  "resolution": "2K",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create an eye-catching food advertising image from this real photograph of the falafel plate with pita, yellow rice, falafel, salad, hummus and sauce cup. Keep the food itself exactly as photographed: every ingredient, its colours, shapes and arrangement, and the bowl or plate. Do not add, remove, redraw or improve any of the food. Remove the table, the burlap cloth and the herb props. Place the dish on a flat warm beige #EBD9BA background. Behind it stands a tall dark olive green #2B3820 arch shape like a doorway, with a thin mustard gold #D3993A line inside its edge. The dish is bigger than the arch and bursts out of it at the bottom and sides, overlapping the frame so it pops forward, with a soft natural shadow under it. Around the dish, a few chickpeas, flat-leaf parsley leaves, a lemon wedge and a sprinkle of sesame seeds float in the air as if just tossed, sharp and in focus. Bright, fresh, appetising studio light, crisp detail. No text, no logos, no hands, no people, no utensils."
+ },
+ "food-015": {
+  "model": "nano-banana-pro",
+  "aspect_ratio": "4:5",
+  "resolution": "2K",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create an eye-catching food advertising image from this real photograph of the wooden bowl of Greek gyro salad. Keep the food itself exactly as photographed: every ingredient, its colours, shapes and arrangement, and the bowl or plate. Do not add, remove, redraw or improve any of the food. Remove the table, the burlap cloth and the herb props. Place the dish on a flat warm beige #EBD9BA background. Behind it stands a tall dark olive green #2B3820 arch shape like a doorway, with a thin mustard gold #D3993A line inside its edge. The dish is bigger than the arch and bursts out of it at the bottom and sides, overlapping the frame so it pops forward, with a soft natural shadow under it. Around the dish, a few black olives, cucumber slices, red onion rings and crumbles of white feta float in the air as if just tossed, sharp and in focus. Bright, fresh, appetising studio light, crisp detail. No text, no logos, no hands, no people, no utensils."
+ },
+ "food-024": {
+  "model": "nano-banana-pro",
+  "aspect_ratio": "4:5",
+  "resolution": "2K",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create an eye-catching food advertising image from this real photograph of the wooden bowl of tabouli with the lemon slice. Keep the food itself exactly as photographed: every ingredient, its colours, shapes and arrangement, and the bowl or plate. Do not add, remove, redraw or improve any of the food. Remove the table, the burlap cloth and the herb props. Place the dish on a flat warm beige #EBD9BA background. Behind it stands a tall dark olive green #2B3820 arch shape like a doorway, with a thin mustard gold #D3993A line inside its edge. The dish is bigger than the arch and bursts out of it at the bottom and sides, overlapping the frame so it pops forward, with a soft natural shadow under it. Around the dish, flat-leaf parsley leaves, a lemon slice and a few diced tomato pieces float in the air as if just tossed, sharp and in focus. Bright, fresh, appetising studio light, crisp detail. No text, no logos, no hands, no people, no utensils."
+ },
+ "food-111": {
+  "model": "nano-banana-pro",
+  "aspect_ratio": "4:5",
+  "resolution": "2K",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create an eye-catching food advertising image from this real photograph of the oval bowl with rice, chicken, salad, pickles, feta and sauce cup. Keep the food itself exactly as photographed: every ingredient, its colours, shapes and arrangement, and the bowl or plate. Do not add, remove, redraw or improve any of the food. Remove the table, the burlap cloth and the herb props. Place the dish on a flat warm beige #EBD9BA background. Behind it stands a tall dark olive green #2B3820 arch shape like a doorway, with a thin mustard gold #D3993A line inside its edge. The dish is bigger than the arch and bursts out of it at the bottom and sides, overlapping the frame so it pops forward, with a soft natural shadow under it. Around the dish, flat-leaf parsley leaves, a few chickpeas and a lemon wedge float in the air as if just tossed, sharp and in focus. Bright, fresh, appetising studio light, crisp detail. No text, no logos, no hands, no people, no utensils."
+ },
+ "food-003": {
+  "model": "nano-banana-pro",
+  "aspect_ratio": "4:5",
+  "resolution": "2K",
+  "input_urls": [
+   "{private-photo-upload}"
+  ],
+  "prompt": "Create an eye-catching food advertising image from this real photograph of the single square piece of baklava, taken out of its plastic takeout box. Keep the food itself exactly as photographed: every ingredient, its colours, shapes and arrangement, and the bowl or plate. Do not add, remove, redraw or improve any of the food. Remove the table, the burlap cloth and the herb props. Place the dish on a flat warm beige #EBD9BA background. Behind it stands a tall dark olive green #2B3820 arch shape like a doorway, with a thin mustard gold #D3993A line inside its edge. The dish is bigger than the arch and bursts out of it at the bottom and sides, overlapping the frame so it pops forward, with a soft natural shadow under it. Around the dish, a scatter of crushed green pistachios, a few walnut pieces and a thin ribbon of golden honey float in the air as if just tossed, sharp and in focus. Bright, fresh, appetising studio light, crisp detail. No text, no logos, no hands, no people, no utensils."
+ }
+}
