@@ -12,6 +12,10 @@ Read this first if you are picking the work up in a new session.
 - Both sheets use the same layout: logo on beige and on dark olive, type, mural scene, room preview on the red walls, palette, two patterns, six spot drawings, real food photos (cut out and arch-framed), and a colour test on the wall red.
 - **Next step (agreed with the designer):** the designer picks or mixes the concepts, then we design **each panel separately** at real size. Do not start panels before the designer has chosen and given panel sizes.
 
+## Round 3 (5 Dec): Concept B murals
+
+The designer picked **Concept B · Painted Village** and asked for both murals. See `walls/README.md` for measurements, files, how they were made and what is left before print.
+
 ## Round 2 (5 Dec, later): page 2 per concept
 
 - Each concept now has a **page 2**: the mural with many more small details, six real dishes styled to pop, and 18 spot drawings in three sets. Page 1 now shows the more detailed mural too.

@@ -1,0 +1,78 @@
+[
+ {
+  "mural": "fix/w1-master.png",
+  "out": "final/elev-wall1-village.jpg",
+  "save_full": "final/wall1-village-with-logo.jpg",
+  "crop": [
+   0,
+   0.08894500561167228,
+   1,
+   1
+  ],
+  "wall_w_in": 281,
+  "wall_h_in": 144,
+  "logo": {
+   "file": "logo-olive-big.png",
+   "cx": 0.821,
+   "cy": 0.165,
+   "w": 0.2
+  },
+  "booth_frac": 0.2917,
+  "booth_label": "top of booth backs if they are 42 in high: everything important sits above this line",
+  "title": "Wall 1 \u00b7 the big wall \u00b7 Painted Village",
+  "notes": [
+   "Width 23 ft 5 in (your measurement). Height 12 ft from Codex's floor plan: please measure floor to ceiling and the booth-back height.",
+   "Logo: your client's own vector logo in dark olive, about 4 ft 8 in wide, in the open sky. It stays a separate vector layer in the print file.",
+   "If the vinyl stops at the booth top, the meadow at the bottom is simply trimmed; the village and stone wall stay whole."
+  ]
+ },
+ {
+  "mural": "fix/w2arch-v2-clean.png",
+  "out": "final/elev-wall2-arch.jpg",
+  "save_full": "final/wall2-arch-with-logo.jpg",
+  "crop": [
+   0.013958,
+   0,
+   0.986042,
+   1
+  ],
+  "wall_w_in": 181,
+  "wall_h_in": 139,
+  "logo": {
+   "file": "logo-olive-big.png",
+   "cx": 0.496,
+   "cy": 0.347,
+   "w": 0.23
+  },
+  "title": "Wall 2 \u00b7 facing the register \u00b7 option 1: the arch",
+  "notes": [
+   "15 ft 1 in \u00d7 11 ft 7 in (your measurement and the floor plan). The logo sits in the sky through the arch, where the Shah's sign is now.",
+   "If the owner puts a lit sign there instead, the painted logo comes out and the sky stays as a clean backdrop.",
+   "Tell me what stands in front of this wall (seating, counter, nothing): the jars and baskets sit in the bottom quarter."
+  ]
+ },
+ {
+  "mural": "out/w2grove-v2.png",
+  "out": "final/elev-wall2-grove.jpg",
+  "save_full": "final/wall2-grove-with-logo.jpg",
+  "crop": [
+   0.013958,
+   0,
+   0.986042,
+   1
+  ],
+  "wall_w_in": 181,
+  "wall_h_in": 139,
+  "logo": {
+   "file": "logo-olive-big.png",
+   "cx": 0.175,
+   "cy": 0.15,
+   "w": 0.23
+  },
+  "title": "Wall 2 \u00b7 facing the register \u00b7 option 2: the olive grove",
+  "notes": [
+   "15 ft 1 in \u00d7 11 ft 7 in. Quieter than the arch: olive grove, ladder and harvest baskets, the village small on the far hill.",
+   "Logo upper left. The baskets and oil jar sit low on the front wall, so they would hide behind seating if there is any."
+  ]
+ }
+]
