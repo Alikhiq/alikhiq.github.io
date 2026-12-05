@@ -106,3 +106,32 @@ def page(c):
 for c in "ab":
     open(f"{H}/sheet-{c}.html", "w").write(page(c))
 print("built")
+
+# ---------- page 2: more details ----------
+import json as _json
+def page2(c):
+    d = C[c]; I = lambda n: A + n
+    G = _json.load(open(f"{H}/art/food-grounds.json")) if os.path.exists(f"{H}/art/food-grounds.json") else {}
+    FOODS = [("032", "Gyro"), ("012", "Falafel plate"), ("015", "Greek gyro salad"), ("024", "Tabouli"), ("111", "Pita House bowl"), ("003", "Baklava")]
+    food = "".join(f'<div class="tile ft" style="background:{G.get("food-"+f, "#EBD9BA")}"><img class=fill src="{I("food-"+f+".jpg")}"><span class=tag>{n}</span></div>' for f, n in FOODS)
+    spots = "".join(f'<div class="tile sp"><img src="{I(c+s)}"><span class=tag>{t}</span></div>' for s, t in [("-spots.png", "Spot drawings · set 1"), ("-spots-s2.png", "Set 2"), ("-spots-s3.png", "Set 3")])
+    dots = "".join(f'<i style="background:{h}"></i>' for _, h, _ in PAL)
+    extra = """
+.ft{width:330px;height:412px}
+.fgrid{display:grid;grid-template-columns:repeat(3,330px);gap:20px;width:1030px;flex:none}
+.sp{width:760px;height:507px}
+.sp img{position:absolute;inset:0;margin:auto;max-width:100%;max-height:100%}
+"""
+    return f"""<!doctype html><meta charset=utf-8><style>{CSS}{extra}</style><div class=wrap>
+<header><img src="{I('logo-olive.png')}"><div><h1>{d['title']} · details</h1><p>A busier mural, real food styled to pop, and more spot drawings.</p></div>
+ <div class=right><div class=dots>{dots}</div>Pita House · brand sheet {d['n']} · page 2</div></header>
+<div class=row style="height:864px">
+ <div class=tile style="width:1290px"><img class=fill src="{I(c+'-mural2.jpg')}"><span class=tag>Mural with more small details · sky left open for the logo</span></div>
+ <div class=fgrid>{food}</div>
+</div>
+<div class=row style="height:507px">{spots}</div>
+<footer>Food is the restaurant's own photos, styled by AI: check every dish against the real plate before print. Concept samples, not final panel artwork.</footer>
+</div>"""
+for c in "ab":
+    if os.path.exists(f"{H}/art/{c}-mural2.jpg"):
+        open(f"{H}/sheet-{c}2.html", "w").write(page2(c))

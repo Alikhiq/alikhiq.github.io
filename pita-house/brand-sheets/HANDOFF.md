@@ -12,6 +12,15 @@ Read this first if you are picking the work up in a new session.
 - Both sheets use the same layout: logo on beige and on dark olive, type, mural scene, room preview on the red walls, palette, two patterns, six spot drawings, real food photos (cut out and arch-framed), and a colour test on the wall red.
 - **Next step (agreed with the designer):** the designer picks or mixes the concepts, then we design **each panel separately** at real size. Do not start panels before the designer has chosen and given panel sizes.
 
+## Round 2 (5 Dec, later): page 2 per concept
+
+- Each concept now has a **page 2**: the mural with many more small details, six real dishes styled to pop, and 18 spot drawings in three sets. Page 1 now shows the more detailed mural too.
+- Styled food (Kie , 2K): each real photo cut out onto beige, bursting out of a dark olive arch, with a few loose ingredients around it. Picks are in : gyro 032, falafel plate 012, Greek gyro salad 015, tabouli 024, Pita House bowl 111, baklava 003 (rerun ).
+- **The first baklava attempt invented a tall pistachio baklava that is not theirs and was rejected.** The rerun prompt () describes the real piece. Check every styled dish against the real plate before print.
+- The styled food images stay out of this repo (they are the client's photos). In  the uploaded photos appear as ; re-upload the originals to get working links.
+- Concept B's new mural () removed the hilltop tower.
+- Kie limits how often you can call it: start no more than about 8 jobs at once, or calls fail with code 429.
+
 ## Decisions already made (do not reopen)
 
 - The red walls are staying. Graphics use **beige as the main ground**, dark olive second, mustard and wine red in small touches. No terracotta (it fights the wall red).

@@ -20,7 +20,10 @@ def main():
             su = json.load(open(os.path.join(HERE, "out", a[a.index("--scene") + 1] + ".json")))["url"]
             urls = [su if u == "{scene}" else u for u in urls]
         assert "{scene}" not in urls, "this job needs --scene NAME"
-        inp["input_urls"] = urls
+        if job["model"].startswith("nano-banana"):
+            inp["image_input"] = urls; inp["resolution"] = job.get("resolution", "2K"); inp["output_format"] = "png"
+        else:
+            inp["input_urls"] = urls
     tasks = {}
     for i in range(1, n + 1):
         r = kie.create(job["model"], inp)
