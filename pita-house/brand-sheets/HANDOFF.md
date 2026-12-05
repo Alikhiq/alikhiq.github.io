@@ -15,10 +15,10 @@ Read this first if you are picking the work up in a new session.
 ## Round 2 (5 Dec, later): page 2 per concept
 
 - Each concept now has a **page 2**: the mural with many more small details, six real dishes styled to pop, and 18 spot drawings in three sets. Page 1 now shows the more detailed mural too.
-- Styled food (Kie , 2K): each real photo cut out onto beige, bursting out of a dark olive arch, with a few loose ingredients around it. Picks are in : gyro 032, falafel plate 012, Greek gyro salad 015, tabouli 024, Pita House bowl 111, baklava 003 (rerun ).
-- **The first baklava attempt invented a tall pistachio baklava that is not theirs and was rejected.** The rerun prompt () describes the real piece. Check every styled dish against the real plate before print.
-- The styled food images stay out of this repo (they are the client's photos). In  the uploaded photos appear as ; re-upload the originals to get working links.
-- Concept B's new mural () removed the hilltop tower.
+- Styled food (Kie `nano-banana-pro`, 2K): each real photo cut out onto beige, bursting out of a dark olive arch, with a few loose ingredients around it. Picks are in `tools/picks2.json`: gyro 032, falafel plate 012, Greek gyro salad 015, tabouli 024, Pita House bowl 111, baklava 003 (rerun `r22`).
+- **The first baklava attempt invented a tall pistachio baklava that is not theirs and was rejected.** The rerun prompt (`tools/prompts/food-003-r2.txt`) describes the real piece. Check every styled dish against the real plate before print.
+- The styled food images stay out of this repo (they are the client's photos). In `jobs.json` the uploaded photos appear as `{private-photo-upload}`; re-upload the originals to get working links.
+- Concept B's new mural (`b-mural2-v1`) removed the hilltop tower.
 - Kie limits how often you can call it: start no more than about 8 jobs at once, or calls fail with code 429.
 
 ## Decisions already made (do not reopen)
